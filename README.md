@@ -1,4 +1,4 @@
-# Founder's Community Dev Trial
+#AI-powered Research Manager
 
 Built an AI-powered Research Assistant using **LangChain** and **OpenAI's GPT model**. The application enables users to efficiently interact with research papers by generating summaries, extracting citations and references, and answering specific queries related to the paper’s content.
 
