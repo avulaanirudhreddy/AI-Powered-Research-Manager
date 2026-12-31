@@ -1,6 +1,9 @@
 #AI-powered Research Manager
+
 #Live Demo 
+
 https://ai-powered-research-manager-hpxadasr7f9x5owmen28cj.streamlit.app/
+
 (in case of any errors refer to readme.md file end)
 
 Built an AI-powered Research Assistant using **LangChain** and **OpenAI's GPT model**. The application enables users to efficiently interact with research papers by generating summaries, extracting citations and references, and answering specific queries related to the paper’s content.
