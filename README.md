@@ -36,6 +36,8 @@ Visit http://localhost:8501 in your browser to access the app.
 
 <ul>
     <li>Upload a research paper: Users upload a PDF of the research paper they want to work with.</li>
+   <img width="1600" height="624" alt="image" src="https://github.com/user-attachments/assets/9f5b6da9-46c6-4b84-bdaa-9555bf896c0e" />
+
     <li>Generate summary: The model processes the text and generates a concise summary.</li>
     <li>Extract citations: The system extracts references and citations from the document.</li>
     <li>Answer queries: The model can answer any specific queries related to the content of the paper.</li>
