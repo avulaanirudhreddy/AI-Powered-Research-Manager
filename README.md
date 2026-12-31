@@ -1,4 +1,7 @@
 #AI-powered Research Manager
+#Live Demo 
+https://ai-powered-research-manager-hpxadasr7f9x5owmen28cj.streamlit.app/
+(in case of any errors refer to readme.md file end)
 
 Built an AI-powered Research Assistant using **LangChain** and **OpenAI's GPT model**. The application enables users to efficiently interact with research papers by generating summaries, extracting citations and references, and answering specific queries related to the paper’s content.
 
@@ -36,8 +39,6 @@ Visit http://localhost:8501 in your browser to access the app.
 
 <ul>
     <li>Upload a research paper: Users upload a PDF of the research paper they want to work with.</li>
-   <img width="1600" height="624" alt="image" src="https://github.com/user-attachments/assets/9f5b6da9-46c6-4b84-bdaa-9555bf896c0e" />
-
     <li>Generate summary: The model processes the text and generates a concise summary.</li>
     <li>Extract citations: The system extracts references and citations from the document.</li>
     <li>Answer queries: The model can answer any specific queries related to the content of the paper.</li>
@@ -61,3 +62,8 @@ Visit http://localhost:8501 in your browser to access the app.
     <li>LangChain for simplifying the process of building LLM-powered applications.</li>
     <li>Streamlit for easy deployment and sharing of web applications.</li>
 </ul>
+# Result
+<img width="1600" height="624" alt="image" src="https://github.com/user-attachments/assets/9f5b6da9-46c6-4b84-bdaa-9555bf896c0e" />
+<img width="1280" height="787" alt="image" src="https://github.com/user-attachments/assets/2007a5ba-2930-4a01-816e-3b181d72cbb8" />
+<img width="1258" height="704" alt="image" src="https://github.com/user-attachments/assets/f679362a-30a6-4c40-9b7f-8a7950379e04" />
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/774812dd-56f4-47d2-93ea-4729df5e3aeb" />
